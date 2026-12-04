@@ -27,6 +27,9 @@ jobs:
       - name: Build debug APK
         run: ./gradlew :app:assembleDebug --stacktrace
 
+      - name: Build release App Bundle (unsigned; signed outside CI with the upload key)
+        run: ./gradlew :app:bundleRelease --stacktrace
+
       - name: Lint (report only)
         run: ./gradlew :app:lintDebug
         continue-on-error: true
@@ -59,3 +62,16 @@ jobs:
             --prerelease --target "$GITHUB_SHA" \
             --title "Latest debug build (${GITHUB_SHA::7})" \
             --notes "Debug test build from commit $GITHUB_SHA. Play Games is not configured, so it runs offline only. Requires Android 7.0+."
+
+      # Unsigned release bundle for signing with the upload key (never stored in the repo or CI).
+      - name: Publish unsigned release bundle
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cp app/build/outputs/bundle/release/app-release.aab Gridaveli-WordSearch-release-unsigned.aab
+          gh release delete bundle-unsigned-latest --yes --cleanup-tag || true
+          gh release create bundle-unsigned-latest Gridaveli-WordSearch-release-unsigned.aab \
+            --prerelease --target "$GITHUB_SHA" \
+            --title "Unsigned release bundle (${GITHUB_SHA::7})" \
+            --notes "UNSIGNED. Sign with the upload key before uploading to Google Play (see README)."
