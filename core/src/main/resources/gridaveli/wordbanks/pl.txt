@@ -1,0 +1,14 @@
+# Gridaveli Word Search — Polish (polski) word bank
+# Source: original list compiled for this project from everyday vocabulary.
+# License: same as the project (see README "Word banks").
+kot pies dom las sok ser miód ryż mak lis koń mysz wilk zając kaczka gęś ryba ptak drzewo kwiat róża słońce księżyc gwiazda
+deszcz śnieg wiatr ogień woda morze jezioro góra rzeka okno drzwi stół krzesło lampa książka chleb mleko masło jabłko gruszka
+śliwka wiśnia jeż koc most wieś lato zima
+ogród kuchnia lustro poduszka świeca łyżka widelec talerz wyspa zamek miasto droga wiosna jesień planeta gitara skrzypce bęben
+walizka krowa świnia jeleń wiewiórka żółw delfin żyrafa tygrys orzeł pingwin cytryna pomarańcza banan pomidor ziemniak cebula
+marchew truskawka malina ciasto niedźwiedź
+motyl krokodyl słoń kangur flaming czekolada biblioteka rower lotnisko szpital parasol kalendarz słownik komputer słonecznik
+tęcza burza wulkan kompas skarb przygoda latarnia teleskop wodospad
+pszczoła mrówka ślimak wąż rekin ośmiornica krab meduza wielbłąd zebra goryl hipopotam nosorożec sowa bocian jaskółka sałatka
+ciastko lody tort awokado morela bakłażan dynia ogórek migdał zeszyt ołówek nożyczki schody zegar kapelusz but koszula kurtka
+szalik rękawiczka plecak ocean wzgórze łąka horyzont pociąg samolot statek port herbata czajnik

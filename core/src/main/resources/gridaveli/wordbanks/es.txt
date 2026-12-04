@@ -1,0 +1,14 @@
+# Gridaveli Word Search — Spanish (español) word bank
+# Source: original list compiled for this project from everyday vocabulary.
+# License: same as the project (see README "Word banks").
+sol mar sal pan oso uva ojo río luz voz paz pez gato perro casa mesa silla agua fuego luna nube lluvia flor árbol
+pato lobo león vaca toro rana mono queso leche arroz limón miel cielo tierra libro playa barco campo calle puerta nieve viento piña niño
+caballo conejo tortuga ballena delfín jirafa tigre águila pájaro gallina naranja manzana plátano tomate patata cebolla zanahoria
+cereza fresa ventana cocina almohada espejo cuchara tenedor lámpara montaña bosque desierto jardín camino ciudad pueblo puente
+castillo invierno verano otoño primavera estrella planeta guitarra violín música tambor maleta
+mariposa cocodrilo elefante canguro pingüino murciélago ardilla chocolate biblioteca bicicleta aeropuerto hospital paraguas
+calendario diccionario computadora girasol relámpago tormenta volcán brújula tesoro aventura frambuesa sandía
+abeja hormiga caracol serpiente tiburón pulpo cangrejo medusa camello cebra gorila hipopótamo rinoceronte búho lechuza cigüeña
+golondrina ensalada galleta helado pastel aguacate albaricoque berenjena calabaza lechuga pepino almendra mantequilla cuaderno
+lápiz tijeras escalera reloj sombrero zapato camisa chaqueta bufanda guante mochila océano colina pradera cascada amanecer
+atardecer horizonte faro telescopio carretera tren avión motocicleta

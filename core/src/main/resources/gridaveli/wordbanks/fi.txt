@@ -1,0 +1,14 @@
+# Gridaveli Word Search — Finnish (suomi) word bank
+# Source: original list compiled for this project from everyday vocabulary.
+# License: same as the project (see README "Word banks").
+kissa koira hiiri karhu kettu susi jänis lehmä ankka hanhi kala lintu puu kukka ruusu kuu tähti sade lumi tuuli tuli vesi meri
+järvi vuori metsä talo ovi pöytä tuoli lamppu kirja leipä maito juusto omena hunaja suola tee muna silmä voi tie kylä saari
+silta linna kesä syksy talvi kevät viulu rumpu sika peura orava kotka norsu siili kakku aarre
+aurinko päärynä kirsikka puutarha ikkuna keittiö peili tyyny peitto kynttilä lusikka haarukka lautanen kaupunki planeetta kitara
+matkalaukku hevonen kilpikonna delfiini kirahvi tiikeri pingviini sitruuna appelsiini banaani tomaatti peruna sipuli porkkana
+mansikka vadelma
+perhonen krokotiili kenguru flamingo suklaa kirjasto polkupyörä lentokenttä sairaala sateenvarjo kalenteri sanakirja tietokone
+sateenkaari ukkonen tulivuori kompassi seikkailu majakka lumihiutale kaukoputki vesiputous
+mehiläinen muurahainen etana käärme hai mustekala rapu meduusa kameli seepra gorilla virtahepo sarvikuono pöllö haikara
+pääskynen salaatti keksi jäätelö avokado aprikoosi munakoiso kurpitsa kurkku manteli vihko lyijykynä sakset portaat kello hattu
+kenkä paita takki huivi lapanen reppu valtameri mäki niitty horisontti juna lentokone laiva satama teekannu

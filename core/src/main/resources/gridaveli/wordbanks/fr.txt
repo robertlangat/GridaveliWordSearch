@@ -1,0 +1,15 @@
+# Gridaveli Word Search — French (français) word bank
+# Source: original list compiled for this project from everyday vocabulary.
+# Words with apostrophes, hyphens or the ligature œ are deliberately excluded.
+# License: same as the project (see README "Word banks").
+chat chien lune mer sel pain lait miel riz thé loup ours lion vache poule pomme poire prune fleur arbre forêt île lac pluie
+neige vent feu ciel nuage plage livre table chaise porte lampe verre clé sac main pied tête rue pont été
+canard cheval maison jardin fenêtre cuisine miroir bougie crayon tortue lapin singe baleine dauphin girafe tigre aigle oiseau
+mouton cochon fraise cerise orange banane tomate carotte oignon fromage beurre chocolat montagne rivière château village marché
+bateau voiture avion printemps automne hiver étoile planète guitare violon tambour valise
+papillon crocodile éléphant kangourou écureuil hérisson flamant framboise ananas bibliothèque bicyclette aéroport hôpital
+parapluie calendrier dictionnaire ordinateur tournesol tonnerre volcan boussole trésor aventure champignon citrouille
+abeille fourmi escargot serpent requin pieuvre crabe méduse chameau zèbre gorille hippopotame rhinocéros hibou cigogne
+hirondelle salade biscuit gâteau glace avocat abricot aubergine courgette laitue concombre amande cahier ciseaux escalier
+horloge chapeau chaussure chemise veste écharpe gant cartable océan colline prairie cascade horizon phare télescope route
+train vélo moto

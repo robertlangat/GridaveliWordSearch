@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Google Play Games Services configuration.
+  REPLACE THIS WHOLE FILE with the "Get resources" XML exported from
+  Play Console → Grow users → Play Games Services → Setup and management → Configuration,
+  keeping the resource names below (rename the exported names if they differ).
+
+  While these placeholders are present the app runs fully offline and labels every
+  online feature as "requires configuration". See README → Google Play Games.
+-->
+<resources>
+    <!-- Numeric Play Games project ID (a.k.a. application ID), e.g. 123456789012 -->
+    <string name="game_services_project_id" translatable="false">000000000000</string>
+
+    <!-- Leaderboard: "Gridaveli Total Score" (integer, higher is better) -->
+    <string name="leaderboard_total_score" translatable="false">REPLACE_leaderboard_total_score</string>
+
+    <!-- 10 standard (non-incremental) achievements -->
+    <string name="achievement_first_word" translatable="false">REPLACE_achievement_first_word</string>
+    <string name="achievement_first_puzzle" translatable="false">REPLACE_achievement_first_puzzle</string>
+    <string name="achievement_five_puzzles" translatable="false">REPLACE_achievement_five_puzzles</string>
+    <string name="achievement_twenty_five_puzzles" translatable="false">REPLACE_achievement_twenty_five_puzzles</string>
+    <string name="achievement_fifty_puzzles" translatable="false">REPLACE_achievement_fifty_puzzles</string>
+    <string name="achievement_one_hundred_puzzles" translatable="false">REPLACE_achievement_one_hundred_puzzles</string>
+    <string name="achievement_fifty_words_found" translatable="false">REPLACE_achievement_fifty_words_found</string>
+    <string name="achievement_five_hundred_words_found" translatable="false">REPLACE_achievement_five_hundred_words_found</string>
+    <string name="achievement_puzzle_without_hints" translatable="false">REPLACE_achievement_puzzle_without_hints</string>
+    <string name="achievement_first_15x15_puzzle" translatable="false">REPLACE_achievement_first_15x15_puzzle</string>
+</resources>

@@ -1,0 +1,14 @@
+# Gridaveli Word Search — Dutch (Nederlands) word bank
+# Source: original list compiled for this project from everyday vocabulary.
+# The digraph IJ is placed as two cells (I, J), as in most printed Dutch word searches.
+# License: same as the project (see README "Word banks").
+kat hond muis beer vos wolf haas koe eend gans vis vogel boom bloem roos zon maan ster regen sneeuw wind vuur water zee meer
+berg bos huis deur tafel stoel lamp boek brood melk kaas appel peer kers honing zout thee uil egel café brug dorp stad weg
+tuin raam keuken spiegel kussen deken kaars lepel vork bord eiland kasteel lente zomer herfst winter planeet gitaar viool
+trommel koffer paard varken hert eekhoorn schildpad dolfijn giraf tijger adelaar pinguïn citroen sinaasappel banaan tomaat
+aardappel wortel aardbei framboos taart
+vlinder krokodil olifant kangoeroe flamingo chocolade bibliotheek fiets vliegveld ziekenhuis paraplu kalender woordenboek
+computer zonnebloem regenboog onweer vulkaan kompas schat avontuur vuurtoren sneeuwvlok telescoop waterval
+bij mier slak slang haai inktvis krab kwal kameel zebra gorilla nijlpaard neushoorn ooievaar zwaluw salade koekje ijsje
+avocado abrikoos aubergine pompoen komkommer amandel schrift potlood schaar trap klok hoed schoen overhemd jas sjaal handschoen
+rugzak oceaan heuvel weide horizon trein vliegtuig schip haven theepot

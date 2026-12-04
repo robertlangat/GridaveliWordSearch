@@ -1,0 +1,14 @@
+# Gridaveli Word Search — Slovak (slovenčina) word bank
+# Source: original list compiled for this project from everyday vocabulary.
+# License: same as the project (see README "Word banks").
+mačka pes dom les syr med ryža mak líška vlk zajac medveď kačica hus ryba vták strom kvet ruža slnko mesiac hviezda dážď sneh
+vietor oheň voda more jazero hora rieka okno dvere stôl stolička lampa kniha chlieb mlieko maslo jablko hruška slivka čerešňa
+čaj vajce most hrad jar leto zima kôň orol slon dúha jež
+záhrada kuchyňa zrkadlo vankúš deka sviečka lyžica vidlička tanier ostrov dedina mesto cesta jeseň planéta gitara husle bubon
+kufor krava prasa jeleň veverička korytnačka delfín žirafa tiger tučniak citrón pomaranč banán paradajka zemiak cibuľa mrkva
+jahoda malina koláč
+motýľ krokodíl klokan plameniak čokoláda knižnica bicykel letisko nemocnica dáždnik kalendár slovník počítač slnečnica búrka
+sopka kompas poklad maják ďalekohľad vodopád
+včela mravec slimák had žralok chobotnica krab medúza ťava zebra gorila hroch nosorožec sova bocian lastovička šalát sušienka
+zmrzlina marhuľa baklažán tekvica uhorka mandľa zošit ceruzka nožnice schody hodiny klobúk topánka košeľa bunda šál rukavica
+batoh oceán kopec lúka obzor vlak lietadlo loď prístav čajník

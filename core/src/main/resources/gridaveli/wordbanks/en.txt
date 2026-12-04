@@ -1,0 +1,14 @@
+# Gridaveli Word Search — English word bank
+# Source: original list compiled for this project from everyday vocabulary
+# (animals, food, nature, home, travel). Not copied from any dictionary or corpus.
+# License: same as the project (see LICENSE / README "Word banks").
+# Format: whitespace-separated words, '#' starts a comment line.
+cat dog sun sea sky owl fox bee ant cow pig hen egg tea map key box cup hat jar pen ink oak elm fig yam bus van arm leg ear eye
+tree bird fish frog lion bear wolf deer duck goat lamb rose lily moon star rain snow wind fire lake hill road ship boat door wall roof lamp book desk milk rice corn
+bread apple grape lemon melon peach plum chair table spoon plate clock stone river cloud storm beach field honey sugar salt
+garden forest island valley meadow summer winter autumn spring planet rocket bridge castle market window kitchen pillow blanket
+candle mirror basket pencil marble violin guitar trumpet orange banana cherry carrot potato tomato pepper butter cheese coffee
+rabbit turtle monkey parrot dolphin penguin giraffe zebra tiger falcon salmon lobster harbor village
+butterfly crocodile elephant kangaroo squirrel hedgehog flamingo raspberry blueberry pineapple strawberry chocolate sandwich
+mountain waterfall lighthouse telescope adventure umbrella notebook calendar dictionary library hospital airplane bicycle
+sunflower snowflake rainbow thunder volcano compass treasure journey

@@ -1,0 +1,14 @@
+# Gridaveli Word Search — Italian (italiano) word bank
+# Source: original list compiled for this project from everyday vocabulary.
+# License: same as the project (see README "Word banks").
+gatto cane sole mare sale pane miele luna fiore casa tavolo acqua fuoco vento pioggia neve nuvola cielo latte riso lupo orso
+leone mucca rana pesce uva pera mela limone libro porta spiaggia barca strada ponte isola lago città caffè virtù
+cavallo coniglio tartaruga balena delfino giraffa tigre aquila uccello gallina arancia banana pomodoro patata cipolla carota
+ciliegia fragola finestra cucina specchio cucchiaio forchetta lampada montagna foresta deserto giardino sentiero villaggio
+castello inverno estate autunno primavera stella pianeta chitarra violino tamburo valigia
+farfalla coccodrillo elefante canguro pinguino pipistrello scoiattolo cioccolato biblioteca bicicletta aeroporto ospedale
+ombrello calendario dizionario girasole arcobaleno temporale vulcano bussola tesoro avventura lampone anguria università
+ape formica lumaca serpente squalo polpo granchio medusa cammello zebra gorilla ippopotamo rinoceronte gufo cicogna rondine
+insalata biscotto gelato torta avocado albicocca melanzana zucca lattuga cetriolo mandorla burro quaderno matita forbici scala
+orologio cappello scarpa camicia giacca sciarpa guanto zaino oceano collina cascata orizzonte faro telescopio treno aereo nave
+porto

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Single-colour version for Android 13+ themed icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha="0.55"
+        android:pathData="M29,26h10a3,3 0,0 1,3 3v10a3,3 0,0 1,-3 3h-10a3,3 0,0 1,-3 -3v-10a3,3 0,0 1,3 -3zM69,26h10a3,3 0,0 1,3 3v10a3,3 0,0 1,-3 3h-10a3,3 0,0 1,-3 -3v-10a3,3 0,0 1,3 -3zM29,66h10a3,3 0,0 1,3 3v10a3,3 0,0 1,-3 3h-10a3,3 0,0 1,-3 -3v-10a3,3 0,0 1,3 -3zM69,66h10a3,3 0,0 1,3 3v10a3,3 0,0 1,-3 3h-10a3,3 0,0 1,-3 -3v-10a3,3 0,0 1,3 -3zM49,26h10a3,3 0,0 1,3 3v10a3,3 0,0 1,-3 3h-10a3,3 0,0 1,-3 -3v-10a3,3 0,0 1,3 -3zM29,46h10a3,3 0,0 1,3 3v10a3,3 0,0 1,-3 3h-10a3,3 0,0 1,-3 -3v-10a3,3 0,0 1,3 -3zM69,46h10a3,3 0,0 1,3 3v10a3,3 0,0 1,-3 3h-10a3,3 0,0 1,-3 -3v-10a3,3 0,0 1,3 -3zM49,66h10a3,3 0,0 1,3 3v10a3,3 0,0 1,-3 3h-10a3,3 0,0 1,-3 -3v-10a3,3 0,0 1,3 -3z"/>
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="13" android:strokeLineCap="round" android:pathData="M34,34L74,74"/>
+</vector>

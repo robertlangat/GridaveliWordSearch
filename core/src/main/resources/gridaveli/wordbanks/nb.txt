@@ -1,0 +1,12 @@
+# Gridaveli Word Search — Norwegian Bokmål (norsk bokmål) word bank
+# Source: original list compiled for this project from everyday vocabulary.
+# License: same as the project (see README "Word banks").
+katt hund mus bjørn rev ulv hare and gås fisk fugl blomst rose sol måne stjerne regn snø vind ild vann hav sjø fjell skog hus
+dør bord stol lampe bok brød melk ost eple pære honning salt egg øye ørn løk bru vei lys skje hage pute gris hest kake smør fjord
+kirsebær vindu kjøkken speil teppe gaffel tallerken slott landsby sommer høst vinter planet gitar fiolin tromme koffert hjort
+ekorn skilpadde delfin sjiraff tiger pingvin sitron appelsin banan tomat potet gulrot jordbær bringebær
+sommerfugl krokodille elefant kenguru flamingo pinnsvin sjokolade bibliotek sykkel flyplass sykehus paraply kalender ordbok
+datamaskin solsikke regnbue torden vulkan kompass skatt eventyr fyrtårn snøfnugg teleskop fossefall
+maur snegle slange hai blekksprut krabbe manet kamel sebra gorilla flodhest neshorn ugle stork svale salat kjeks iskrem bløtkake
+avokado aprikos aubergine gresskar agurk mandel hefte blyant saks trapp klokke hatt sko skjorte jakke skjerf vott ryggsekk
+bakke eng horisont tog båt havn tekanne

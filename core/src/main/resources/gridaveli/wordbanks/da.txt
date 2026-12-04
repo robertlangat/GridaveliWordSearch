@@ -1,0 +1,12 @@
+# Gridaveli Word Search — Danish (dansk) word bank
+# Source: original list compiled for this project from everyday vocabulary.
+# License: same as the project (see README "Word banks").
+kat hund mus bjørn ræv ulv hare and gås fisk fugl træ blomst rose sol måne stjerne regn sne vind ild vand hav bjerg skov hus
+dør bord stol lampe bog brød mælk ost æble pære honning salt øje ørn løg bro slot vej lys ske have pude gris hest kage smør
+kirsebær vindue køkken spejl tæppe gaffel tallerken landsby forår sommer efterår vinter planet guitar violin tromme kuffert
+hjort egern skildpadde delfin giraf tiger pingvin citron appelsin banan tomat kartoffel gulerod jordbær hindbær
+sommerfugl krokodille elefant kænguru flamingo pindsvin chokolade bibliotek cykel lufthavn hospital paraply kalender ordbog
+computer solsikke regnbue torden vulkan kompas skat eventyr fyrtårn snefnug teleskop vandfald
+myre snegl slange haj blæksprutte krabbe vandmand kamel zebra gorilla flodhest næsehorn ugle stork svale salat kiks lagkage
+avocado abrikos aubergine græskar agurk mandel hæfte blyant saks trappe hat sko skjorte jakke halstørklæde vante rygsæk ocean
+bakke eng horisont tog flyvemaskine skib havn tekande

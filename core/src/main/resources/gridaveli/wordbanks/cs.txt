@@ -1,0 +1,13 @@
+# Gridaveli Word Search — Czech (čeština) word bank
+# Source: original list compiled for this project from everyday vocabulary.
+# License: same as the project (see README "Word banks").
+kočka pes dům les sýr med rýže mák liška vlk zajíc medvěd kachna husa ryba pták strom květina růže slunce měsíc hvězda déšť
+sníh vítr oheň voda moře jezero hora řeka okno dveře stůl židle lampa kniha chléb mléko máslo jablko hruška švestka třešeň
+čaj vejce most hrad jaro léto zima kůň tygr orel duha slon kolo dort
+zahrada kuchyně zrcadlo polštář deka svíčka lžíce vidlička talíř ostrov vesnice město cesta podzim planeta kytara housle buben
+kufr kráva prase jelen veverka želva delfín žirafa tučňák citron pomeranč banán rajče brambora cibule mrkev jahoda malina
+motýl krokodýl klokan plameňák ježek čokoláda knihovna letiště nemocnice deštník kalendář slovník počítač slunečnice bouřka
+sopka kompas poklad maják dalekohled vodopád
+včela mravenec šnek had žralok chobotnice krab medúza velbloud zebra gorila hroch nosorožec sova čáp vlaštovka salát sušenka
+zmrzlina meruňka lilek dýně okurka mandle sešit tužka nůžky schody hodiny klobouk bota košile bunda šála rukavice batoh oceán
+kopec louka obzor vlak letadlo loď přístav čajník

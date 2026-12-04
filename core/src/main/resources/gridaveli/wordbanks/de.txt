@@ -1,0 +1,15 @@
+# Gridaveli Word Search — German (Deutsch) word bank
+# Source: original list compiled for this project from everyday vocabulary.
+# Words are stored in upper case in the grid; ß would be shown as ẞ (none currently used).
+# License: same as the project (see README "Word banks").
+Hund Katze Maus Bär Fuchs Wolf Hase Kuh Ente Gans Fisch Vogel Baum Blume Rose Sonne Mond Stern Regen Schnee Wind Feuer
+Wasser Meer See Berg Wald Haus Tür Tisch Stuhl Lampe Buch Brot Milch Käse Apfel Birne Honig Salz Tee Uhr Weg Hut Igel Möwe
+Garten Fenster Küche Spiegel Kissen Decke Kerze Löffel Gabel Teller Insel Brücke Schloss Dorf Stadt Frühling Sommer Herbst
+Winter Planet Gitarre Geige Trommel Koffer Pferd Schwein Hirsch Delfin Giraffe Tiger Adler Pinguin Zitrone Orange Banane
+Tomate Kartoffel Zwiebel Möhre Erdbeere Himbeere Kirsche Butter Kuchen
+Eichhörnchen Schildkröte Krokodil Elefant Känguru Flamingo Schokolade Bibliothek Fahrrad Flughafen Krankenhaus Regenschirm
+Kalender Wörterbuch Computer Sonnenblume Regenbogen Gewitter Vulkan Kompass Schatz Abenteuer Leuchtturm Schneeflocke Teleskop
+Wasserfall
+Biene Ameise Schnecke Schlange Hai Krake Krebs Qualle Kamel Zebra Gorilla Nilpferd Nashorn Eule Storch Schwalbe Salat Keks Eis
+Torte Avocado Aprikose Aubergine Kürbis Gurke Mandel Heft Bleistift Schere Treppe Mütze Schuh Hemd Jacke Schal Handschuh
+Rucksack Ozean Hügel Wiese Horizont Zug Flugzeug Schiff Hafen Bahnhof Märchen Gemüse Würfel

@@ -1,0 +1,12 @@
+# Gridaveli Word Search — Swedish (svenska) word bank
+# Source: original list compiled for this project from everyday vocabulary.
+# License: same as the project (see README "Word banks").
+katt hund mus björn räv varg hare anka gås fisk fågel träd blomma ros sol måne regn snö vind eld hav sjö berg skog hus dörr
+bord stol lampa bok bröd mjölk ost äpple päron honung salt ägg öga örn ljus sked bro stad väg vår lök kaka smör
+stjärna vatten körsbär trädgård fönster kök spegel kudde filt gaffel tallrik skärgård slott sommar höst vinter planet gitarr
+fiol trumma resväska häst gris hjort ekorre delfin giraff tiger pingvin citron apelsin banan tomat potatis morot jordgubbe hallon
+sköldpadda fjäril krokodil elefant känguru flamingo igelkott choklad bibliotek cykel flygplats sjukhus paraply kalender ordbok
+dator solros regnbåge åska vulkan kompass skatt äventyr fyrtorn snöflinga teleskop vattenfall
+myra snigel orm haj bläckfisk krabba manet kamel zebra gorilla flodhäst noshörning uggla stork svala sallad kex glass tårta
+avokado aprikos aubergine pumpa gurka mandel häfte penna sax trappa klocka hatt sko skjorta jacka halsduk vante ryggsäck ocean
+kulle äng horisont tåg flygplan fartyg hamn tekanna

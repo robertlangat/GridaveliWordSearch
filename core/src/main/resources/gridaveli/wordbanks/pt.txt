@@ -1,0 +1,15 @@
+# Gridaveli Word Search — Portuguese (português) word bank
+# Source: original list compiled for this project from everyday vocabulary.
+# Hyphenated words (e.g. guarda-chuva) are deliberately excluded.
+# License: same as the project (see README "Word banks").
+gato cão sol mar sal pão mel lua rio flor casa mesa água fogo vento chuva neve nuvem céu leite arroz queijo pato lobo leão
+vaca porco rato sapo uva pera maçã limão livro porta praia barco rua ponte ilha lago
+cavalo coelho tartaruga baleia golfinho girafa tigre águia pássaro galinha laranja banana tomate batata cebola cenoura cereja
+morango janela cozinha espelho colher garfo lâmpada montanha floresta deserto jardim caminho cidade aldeia castelo inverno verão
+outono primavera estrela planeta guitarra violino tambor mala
+borboleta crocodilo elefante canguru pinguim morcego esquilo chocolate biblioteca bicicleta aeroporto hospital calendário
+dicionário computador girassol relâmpago tempestade vulcão bússola tesouro aventura framboesa melancia abacaxi
+abelha formiga caracol serpente tubarão polvo caranguejo medusa camelo zebra gorila hipopótamo rinoceronte coruja cegonha
+andorinha salada biscoito sorvete bolo abacate damasco berinjela abóbora alface pepino amêndoa manteiga caderno lápis tesoura
+escada relógio chapéu sapato camisa casaco cachecol luva mochila oceano colina cachoeira horizonte farol telescópio estrada
+comboio avião
