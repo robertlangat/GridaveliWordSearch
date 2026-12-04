@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="watch_ad_for_hint">Regarder une pub pour un indice</string>
+    <string name="hint_reward_earned">+1 indice. Merci d\'avoir regardé !</string>
+    <string name="ad_not_ready">Aucune publicité disponible pour le moment. Réessayez plus tard.</string>
+    <string name="ads_section">Publicités</string>
+    <string name="privacy_options">Confidentialité et choix publicitaires</string>
     <string name="subtitle">Mots mêlés</string>
     <string name="tagline">Trouvez chaque mot. Suivez la piste.</string>
     <string name="continue_game">Continuer</string>

@@ -7,6 +7,8 @@ coreKtx = "1.16.0"
 lifecycle = "2.9.1"
 playGames = "20.1.2"
 junit = "4.13.2"
+playAds = "24.4.0"
+ump = "3.2.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -21,6 +23,8 @@ androidx-compose-foundation = { group = "androidx.compose.foundation", name = "f
 androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
 androidx-compose-material-icons-core = { group = "androidx.compose.material", name = "material-icons-core" }
 play-games-v2 = { group = "com.google.android.gms", name = "play-services-games-v2", version.ref = "playGames" }
+play-services-ads = { group = "com.google.android.gms", name = "play-services-ads", version.ref = "playAds" }
+ump = { group = "com.google.android.ump", name = "user-messaging-platform", version.ref = "ump" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 
 [plugins]

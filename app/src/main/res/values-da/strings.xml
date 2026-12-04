@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="watch_ad_for_hint">Se en reklame for et hint</string>
+    <string name="hint_reward_earned">+1 hint. Tak, fordi du så med!</string>
+    <string name="ad_not_ready">Der er ingen reklame lige nu. Prøv igen senere.</string>
+    <string name="ads_section">Reklamer</string>
+    <string name="privacy_options">Privatliv og annoncevalg</string>
     <string name="subtitle">Ordjagt</string>
     <string name="tagline">Find hvert ord. Følg sporet.</string>
     <string name="continue_game">Fortsæt</string>

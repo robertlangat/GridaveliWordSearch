@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="watch_ad_for_hint">Pozrieť reklamu a získať nápovedu</string>
+    <string name="hint_reward_earned">+1 nápoveda. Vďaka za pozretie!</string>
+    <string name="ad_not_ready">Momentálne nie je dostupná žiadna reklama. Skúste to neskôr.</string>
+    <string name="ads_section">Reklamy</string>
+    <string name="privacy_options">Súkromie a voľby reklám</string>
     <string name="subtitle">Osemsmerovka</string>
     <string name="tagline">Nájdite každé slovo. Choďte po stope.</string>
     <string name="continue_game">Pokračovať</string>

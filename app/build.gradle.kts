@@ -15,6 +15,13 @@ val keystoreProps = Properties().apply {
 }
 fun signingValue(key: String, env: String): String? = keystoreProps.getProperty(key) ?: System.getenv(env)
 
+// AdMob: app ID and release ad unit IDs come from gradle.properties (gridaveli.admob.*).
+fun admob(key: String): String = (project.findProperty("gridaveli.admob.$key") as String?)?.trim().orEmpty()
+// Google's official test ad units — always used by debug builds.
+val testBanner = "ca-app-pub-3940256099942544/9214589741"
+val testInterstitial = "ca-app-pub-3940256099942544/1033173712"
+val testRewarded = "ca-app-pub-3940256099942544/5224354917"
+
 android {
     namespace = "com.gridaveli.wordsearch"
     compileSdk = 36
@@ -25,6 +32,7 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0.0"
+        manifestPlaceholders["admobAppId"] = admob("appId")
     }
 
     signingConfigs {
@@ -40,7 +48,15 @@ android {
     }
 
     buildTypes {
+        debug {
+            buildConfigField("String", "ADMOB_BANNER_ID", "\"$testBanner\"")
+            buildConfigField("String", "ADMOB_INTERSTITIAL_ID", "\"$testInterstitial\"")
+            buildConfigField("String", "ADMOB_REWARDED_ID", "\"$testRewarded\"")
+        }
         release {
+            buildConfigField("String", "ADMOB_BANNER_ID", "\"${admob("bannerId")}\"")
+            buildConfigField("String", "ADMOB_INTERSTITIAL_ID", "\"${admob("interstitialId")}\"")
+            buildConfigField("String", "ADMOB_REWARDED_ID", "\"${admob("rewardedId")}\"")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
@@ -55,6 +71,7 @@ android {
 
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 
     packaging {
@@ -82,6 +99,8 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     implementation(libs.play.games.v2)
+    implementation(libs.play.services.ads)
+    implementation(libs.ump)
 
     testImplementation(libs.junit)
 }

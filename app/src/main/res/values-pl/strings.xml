@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="watch_ad_for_hint">Obejrzyj reklamę, aby dostać podpowiedź</string>
+    <string name="hint_reward_earned">+1 podpowiedź. Dziękujemy za obejrzenie!</string>
+    <string name="ad_not_ready">Brak dostępnej reklamy. Spróbuj później.</string>
+    <string name="ads_section">Reklamy</string>
+    <string name="privacy_options">Prywatność i ustawienia reklam</string>
     <string name="subtitle">Wykreślanka</string>
     <string name="tagline">Znajdź każde słowo. Podążaj śladem.</string>
     <string name="continue_game">Kontynuuj</string>

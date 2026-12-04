@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="watch_ad_for_hint">Ver um anúncio para ganhar uma dica</string>
+    <string name="hint_reward_earned">+1 dica. Obrigado por assistir!</string>
+    <string name="ad_not_ready">Nenhum anúncio disponível agora. Tente mais tarde.</string>
+    <string name="ads_section">Anúncios</string>
+    <string name="privacy_options">Privacidade e opções de anúncios</string>
     <string name="subtitle">Caça-palavras</string>
     <string name="tagline">Encontre cada palavra. Siga a trilha.</string>
     <string name="continue_game">Continuar</string>

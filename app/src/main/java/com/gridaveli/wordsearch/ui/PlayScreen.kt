@@ -48,13 +48,16 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.min
 import com.gridaveli.wordsearch.R
+import com.gridaveli.wordsearch.ads.AdBanner
+import com.gridaveli.wordsearch.ads.AdsManager
+import androidx.compose.foundation.layout.navigationBarsPadding
 import com.gridaveli.wordsearch.core.GameState
 import com.gridaveli.wordsearch.core.Scoring
 import com.gridaveli.wordsearch.ui.theme.LocalBoardColors
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun PlayScreen(vm: GameViewModel, onHome: () -> Unit, onSelectionStep: () -> Unit) {
+fun PlayScreen(vm: GameViewModel, ads: AdsManager, onHome: () -> Unit, onSelectionStep: () -> Unit) {
     val game = vm.game
     if (game == null) {
         LaunchedEffect(Unit) { vm.continueOrStart() }
@@ -80,6 +83,7 @@ fun PlayScreen(vm: GameViewModel, onHome: () -> Unit, onSelectionStep: () -> Uni
                 },
             )
         },
+        bottomBar = { AdBanner(ads, Modifier.navigationBarsPadding()) },
     ) { pad ->
         BoxWithConstraints(Modifier.padding(pad).fillMaxSize().padding(horizontal = 12.dp, vertical = 8.dp)) {
             val wide = maxWidth > maxHeight * 1.05f
@@ -101,14 +105,14 @@ fun PlayScreen(vm: GameViewModel, onHome: () -> Unit, onSelectionStep: () -> Uni
                 Row(Modifier.fillMaxSize(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     board(Modifier.weight(1f).fillMaxHeight())
                     Column(Modifier.width(sideWidth).fillMaxHeight()) {
-                        ProgressHeader(vm, game)
+                        ProgressHeader(vm, ads, game)
                         Spacer(Modifier.size(8.dp))
                         WordList(game, Modifier.fillMaxWidth().weight(1f).verticalScroll(rememberScrollState()))
                     }
                 }
             } else {
                 Column(Modifier.fillMaxSize()) {
-                    ProgressHeader(vm, game)
+                    ProgressHeader(vm, ads, game)
                     Spacer(Modifier.size(8.dp))
                     Box(Modifier.fillMaxWidth().weight(1f)) { board(Modifier.fillMaxSize()) }
                     Spacer(Modifier.size(8.dp))
@@ -134,14 +138,14 @@ fun PlayScreen(vm: GameViewModel, onHome: () -> Unit, onSelectionStep: () -> Uni
                     Text(stringResource(R.string.hints_left, vm.progress.hints))
                 }
             },
-            confirmButton = { Button(onClick = vm::nextLevel) { Text(stringResource(R.string.next_level)) } },
+            confirmButton = { Button(onClick = { ads.onLevelAdvance(p.level) { vm.nextLevel() } }) { Text(stringResource(R.string.next_level)) } },
             dismissButton = { TextButton(onClick = onHome) { Text(stringResource(R.string.home)) } },
         )
     }
 }
 
 @Composable
-private fun ProgressHeader(vm: GameViewModel, game: GameState) {
+private fun ProgressHeader(vm: GameViewModel, ads: AdsManager, game: GameState) {
     val total = game.puzzle.placements.size
     val found = game.found.size
     Column(Modifier.fillMaxWidth()) {
@@ -160,6 +164,11 @@ private fun ProgressHeader(vm: GameViewModel, game: GameState) {
                 Icon(Icons.Filled.Search, contentDescription = null, modifier = Modifier.size(18.dp))
                 Spacer(Modifier.size(6.dp))
                 Text(stringResource(R.string.hint_button) + " · " + vm.progress.hints, maxLines = 1)
+            }
+        }
+        if (vm.progress.hints == 0 && !game.isComplete && ads.canShowAds && ads.rewardedEnabled) {
+            TextButton(onClick = { ads.showRewarded(onReward = vm::grantRewardHint, onUnavailable = vm::adUnavailable) }) {
+                Text(stringResource(R.string.watch_ad_for_hint))
             }
         }
         Spacer(Modifier.size(6.dp))

@@ -37,11 +37,12 @@ import androidx.compose.ui.unit.dp
 import com.gridaveli.wordsearch.R
 import com.gridaveli.wordsearch.core.Language
 import com.gridaveli.wordsearch.data.ThemeMode
+import com.gridaveli.wordsearch.ads.AdsManager
 import com.gridaveli.wordsearch.games.PlayGamesManager
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun SettingsScreen(vm: GameViewModel, games: PlayGamesManager, onBack: () -> Unit, onSignIn: () -> Unit) {
+fun SettingsScreen(vm: GameViewModel, games: PlayGamesManager, ads: AdsManager, onBack: () -> Unit, onSignIn: () -> Unit) {
     val context = LocalContext.current
     Scaffold(
         topBar = {
@@ -125,6 +126,15 @@ fun SettingsScreen(vm: GameViewModel, games: PlayGamesManager, onBack: () -> Uni
                 Column(rowMod.padding(horizontal = 16.dp, vertical = 4.dp)) {
                     PlayGamesStatus(games, vm.profile.scorePending || vm.profile.pendingAchievements.isNotEmpty(), onSignIn)
                     games.lastError?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error) }
+                }
+            }
+            if (ads.privacyOptionsRequired) {
+                item {
+                    HorizontalDivider(rowMod.padding(vertical = 8.dp))
+                    Header(stringResource(R.string.ads_section), rowMod)
+                    OutlinedButton(onClick = ads::showPrivacyOptions, modifier = rowMod.padding(horizontal = 16.dp)) {
+                        Text(stringResource(R.string.privacy_options))
+                    }
                 }
             }
             item { androidx.compose.foundation.layout.Spacer(Modifier.padding(16.dp)) }

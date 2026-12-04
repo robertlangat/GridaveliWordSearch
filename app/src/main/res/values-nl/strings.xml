@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="watch_ad_for_hint">Bekijk een advertentie voor een hint</string>
+    <string name="hint_reward_earned">+1 hint. Bedankt voor het kijken!</string>
+    <string name="ad_not_ready">Er is nu geen advertentie beschikbaar. Probeer het later opnieuw.</string>
+    <string name="ads_section">Advertenties</string>
+    <string name="privacy_options">Privacy en advertentiekeuzes</string>
     <string name="subtitle">Woordzoeker</string>
     <string name="tagline">Vind elk woord. Volg het spoor.</string>
     <string name="continue_game">Doorgaan</string>

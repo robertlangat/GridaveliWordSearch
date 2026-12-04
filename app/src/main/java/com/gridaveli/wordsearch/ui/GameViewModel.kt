@@ -33,6 +33,8 @@ sealed interface GameEvent {
     data class AchievementUnlocked(val achievement: Achievement) : GameEvent
     data class Hint(val stage: Int, val free: Boolean) : GameEvent
     data object NoHintsLeft : GameEvent
+    data object HintRewarded : GameEvent
+    data object AdUnavailable : GameEvent
     /** Something worth pushing to Play Games changed. */
     data object SyncRequested : GameEvent
 }
@@ -148,6 +150,17 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
             HintOutcome.NoHintsLeft -> _events.tryEmit(GameEvent.NoHintsLeft)
             HintOutcome.NothingToHint -> Unit
         }
+    }
+
+    /** Rewarded ad watched to the end: +1 Letter Trail hint for this language. */
+    fun grantRewardHint() {
+        progress = progress.copy(hints = minOf(LanguageProgress.MAX_HINTS, progress.hints + 1))
+        store.saveProgress(progress)
+        _events.tryEmit(GameEvent.HintRewarded)
+    }
+
+    fun adUnavailable() {
+        _events.tryEmit(GameEvent.AdUnavailable)
     }
 
     fun clearHintFlash(id: Long) {

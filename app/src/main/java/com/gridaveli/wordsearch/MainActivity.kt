@@ -30,6 +30,7 @@ import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.unit.dp
+import com.gridaveli.wordsearch.ads.AdsManager
 import com.gridaveli.wordsearch.games.GamesConfig
 import com.gridaveli.wordsearch.games.PlayGamesManager
 import com.gridaveli.wordsearch.ui.AchievementsScreen
@@ -48,14 +49,17 @@ import kotlinx.coroutines.launch
 class MainActivity : ComponentActivity() {
     private val vm: GameViewModel by viewModels()
     private lateinit var games: PlayGamesManager
+    private lateinit var ads: AdsManager
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         games = PlayGamesManager(this, GamesConfig(this))
+        ads = AdsManager(this)
+        ads.gatherConsentAndInit()
         setContent {
             GridaveliTheme(vm.settings.theme) {
-                AppRoot(vm, games, onSync = ::sync, onSignIn = { games.signIn { sync() } })
+                AppRoot(vm, games, ads, onSync = ::sync, onSignIn = { games.signIn { sync() } })
             }
         }
     }
@@ -70,7 +74,7 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-private fun AppRoot(vm: GameViewModel, games: PlayGamesManager, onSync: () -> Unit, onSignIn: () -> Unit) {
+private fun AppRoot(vm: GameViewModel, games: PlayGamesManager, ads: AdsManager, onSync: () -> Unit, onSignIn: () -> Unit) {
     // Saved across rotation and process death; the puzzle itself is restored from disk by the ViewModel.
     var screen by rememberSaveable { mutableStateOf(Screen.HOME) }
     val snackbar = remember { SnackbarHostState() }
@@ -114,6 +118,11 @@ private fun AppRoot(vm: GameViewModel, games: PlayGamesManager, onSync: () -> Un
                     )
                 }
                 GameEvent.NoHintsLeft -> notify(context.getString(R.string.no_hints_left))
+                GameEvent.HintRewarded -> {
+                    if (s.sound) sound.hint()
+                    notify(context.getString(R.string.hint_reward_earned))
+                }
+                GameEvent.AdUnavailable -> notify(context.getString(R.string.ad_not_ready))
                 GameEvent.SyncRequested -> onSync()
             }
         }
@@ -125,12 +134,12 @@ private fun AppRoot(vm: GameViewModel, games: PlayGamesManager, onSync: () -> Un
         Box(Modifier.fillMaxSize()) {
             val home = { screen = Screen.HOME }
             when (screen) {
-                Screen.HOME -> HomeScreen(vm, games, onNavigate = { screen = it }, onSignIn = onSignIn)
+                Screen.HOME -> HomeScreen(vm, games, ads, onNavigate = { screen = it }, onSignIn = onSignIn)
                 Screen.PLAY -> PlayScreen(
-                    vm, onHome = home,
+                    vm, ads, onHome = home,
                     onSelectionStep = { if (vm.settings.haptics) haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove) },
                 )
-                Screen.SETTINGS -> SettingsScreen(vm, games, onBack = home, onSignIn = onSignIn)
+                Screen.SETTINGS -> SettingsScreen(vm, games, ads, onBack = home, onSignIn = onSignIn)
                 Screen.LEADERBOARDS -> LeaderboardsScreen(vm, games, onBack = home, onSignIn = onSignIn)
                 Screen.ACHIEVEMENTS -> AchievementsScreen(vm, games, onBack = home, onSignIn = onSignIn)
             }

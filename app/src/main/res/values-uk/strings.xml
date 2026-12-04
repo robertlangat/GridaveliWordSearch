@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="watch_ad_for_hint">Переглянути рекламу й отримати підказку</string>
+    <string name="hint_reward_earned">+1 підказка. Дякуємо за перегляд!</string>
+    <string name="ad_not_ready">Зараз немає доступної реклами. Спробуйте пізніше.</string>
+    <string name="ads_section">Реклама</string>
+    <string name="privacy_options">Конфіденційність і налаштування реклами</string>
     <string name="subtitle">Пошук слів</string>
     <string name="tagline">Знайдіть кожне слово. Ідіть слідом.</string>
     <string name="continue_game">Продовжити</string>

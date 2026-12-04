@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name" translatable="false">Gridaveli Word Search</string>
+    <string name="watch_ad_for_hint">Watch an ad for a hint</string>
+    <string name="hint_reward_earned">+1 hint earned. Thanks for watching!</string>
+    <string name="ad_not_ready">No ad is available right now. Try again later.</string>
+    <string name="ads_section">Ads</string>
+    <string name="privacy_options">Privacy and ad choices</string>
     <string name="subtitle">Word Search</string>
     <string name="tagline">Find every word. Follow the trail.</string>
     <string name="continue_game">Continue</string>

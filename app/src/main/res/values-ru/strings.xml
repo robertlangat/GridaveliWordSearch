@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="watch_ad_for_hint">Посмотреть рекламу и получить подсказку</string>
+    <string name="hint_reward_earned">+1 подсказка. Спасибо за просмотр!</string>
+    <string name="ad_not_ready">Сейчас нет доступной рекламы. Попробуйте позже.</string>
+    <string name="ads_section">Реклама</string>
+    <string name="privacy_options">Конфиденциальность и настройки рекламы</string>
     <string name="subtitle">Поиск слов</string>
     <string name="tagline">Найдите все слова. Идите по следу.</string>
     <string name="continue_game">Продолжить</string>

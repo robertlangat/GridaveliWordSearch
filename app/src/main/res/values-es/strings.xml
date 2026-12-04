@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="watch_ad_for_hint">Ver un anuncio para obtener una pista</string>
+    <string name="hint_reward_earned">+1 pista. ¡Gracias por verlo!</string>
+    <string name="ad_not_ready">No hay ningún anuncio disponible ahora. Inténtalo más tarde.</string>
+    <string name="ads_section">Anuncios</string>
+    <string name="privacy_options">Privacidad y opciones de anuncios</string>
     <string name="subtitle">Sopa de letras</string>
     <string name="tagline">Encuentra cada palabra. Sigue el rastro.</string>
     <string name="continue_game">Continuar</string>

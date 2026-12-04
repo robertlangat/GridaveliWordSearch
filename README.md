@@ -204,6 +204,45 @@ placeholders are gone.
   between devices, because cloud saves are not implemented. Adding Play Games Saved
   Games would allow merging.
 
+## AdMob ads
+
+| | |
+|---|---|
+| App ID | `ca-app-pub-8306955081407788~2371540012` |
+| Banner | `ca-app-pub-8306955081407788/2574507962` (release builds) |
+| Interstitial | `ca-app-pub-8306955081407788/8434385486` (release builds) |
+| Rewarded | not set. Add `gridaveli.admob.rewardedId` to turn it on in release builds. |
+
+The IDs are in `gradle.properties` under `gridaveli.admob.*`. **Debug builds always
+use Google's official test ad units.** Never tap live ads on your own test phone,
+because AdMob can suspend the account for invalid clicks.
+
+**Where ads appear**
+- **Banner:** an anchored adaptive banner at the bottom of the Home and Play screens.
+- **Interstitial:** only when you tap *Next level*. Never before level 3 is done,
+  at most once every 3 levels, and at most once every 3 minutes.
+- **Rewarded:** when you have 0 hints, *Watch an ad for a hint* gives +1 Letter
+  Trail hint, but only after you watch the whole ad.
+- **Without ads:** if there is no network, no ad fill or no consent, the game just
+  continues.
+
+**Consent**
+- Google's UMP SDK shows Google's consent form before any ad request where the
+  law requires it: the EEA, UK and Switzerland, and US states with privacy laws.
+- Create and publish the GDPR message, and the US states message if you want it, in
+  AdMob → Privacy & messaging.
+- Settings shows *Privacy and ad choices* when UMP says the player must be able to
+  change consent.
+
+**Before release**
+1. **Play Console → App content.** Declare *Contains ads*. Add a privacy policy URL.
+   In Data safety, list the advertising ID and the data the Google Mobile Ads SDK
+   collects.
+2. **app-ads.txt.** Publish it on the developer website listed in the Play Store
+   entry. AdMob → Apps → app-ads.txt gives you the line to use.
+3. **Children.** If the game targets children, you must follow the Families policy
+   and set child-directed tagging. The current build doesn't set it.
+
 ## Signed Android App Bundle (for Google Play)
 
 Never commit keys or passwords. `.gitignore` already excludes `keystore.properties`,

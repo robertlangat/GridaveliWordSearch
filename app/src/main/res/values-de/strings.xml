@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="watch_ad_for_hint">Werbung ansehen für einen Hinweis</string>
+    <string name="hint_reward_earned">+1 Hinweis. Danke fürs Ansehen!</string>
+    <string name="ad_not_ready">Gerade ist keine Werbung verfügbar. Versuche es später erneut.</string>
+    <string name="ads_section">Werbung</string>
+    <string name="privacy_options">Datenschutz und Werbeoptionen</string>
     <string name="subtitle">Wortsuche</string>
     <string name="tagline">Finde jedes Wort. Folge der Spur.</string>
     <string name="continue_game">Weiterspielen</string>

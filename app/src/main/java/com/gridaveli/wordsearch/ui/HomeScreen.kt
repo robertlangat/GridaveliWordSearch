@@ -34,11 +34,14 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.gridaveli.wordsearch.R
+import com.gridaveli.wordsearch.ads.AdBanner
+import com.gridaveli.wordsearch.ads.AdsManager
 import com.gridaveli.wordsearch.games.PlayGamesManager
 
 @Composable
-fun HomeScreen(vm: GameViewModel, games: PlayGamesManager, onNavigate: (Screen) -> Unit, onSignIn: () -> Unit) {
-    BoxWithConstraints(Modifier.fillMaxSize().safeDrawingPadding()) {
+fun HomeScreen(vm: GameViewModel, games: PlayGamesManager, ads: AdsManager, onNavigate: (Screen) -> Unit, onSignIn: () -> Unit) {
+    Column(Modifier.fillMaxSize().safeDrawingPadding()) {
+    BoxWithConstraints(Modifier.fillMaxWidth().weight(1f)) {
         val tile = if (maxWidth < 340.dp) 24.dp else 32.dp
         Column(
             Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
@@ -99,6 +102,8 @@ fun HomeScreen(vm: GameViewModel, games: PlayGamesManager, onNavigate: (Screen) 
                 PlayGamesStatus(games, vm.profile.scorePending || vm.profile.pendingAchievements.isNotEmpty(), onSignIn)
             }
         }
+    }
+    AdBanner(ads)
     }
 }
 
