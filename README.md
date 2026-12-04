@@ -234,8 +234,9 @@ because AdMob can suspend the account for invalid clicks.
 - Settings shows *Privacy and ad choices* when UMP says the player must be able to
   change consent.
 
-**Privacy policy:** https://robertlangat.github.io/GridaveliWordSearch/privacy-policy.html
-(source `docs/privacy-policy.html`, served by GitHub Pages from `/docs` on `main`; linked in Settings).
+**Privacy policy:** https://github.com/robertlangat/GridaveliWordSearch/blob/main/PRIVACY.md (`PRIVACY.md`, linked in Settings).
+If GitHub Pages is turned on (Settings → Pages → main, /docs), the same policy is also at
+https://robertlangat.github.io/GridaveliWordSearch/privacy-policy.html.
 
 **Before release**
 1. **Play Console → App content.** Declare *Contains ads*. Add a privacy policy URL.

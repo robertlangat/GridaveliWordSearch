@@ -40,7 +40,7 @@ import com.gridaveli.wordsearch.data.ThemeMode
 import com.gridaveli.wordsearch.ads.AdsManager
 import com.gridaveli.wordsearch.games.PlayGamesManager
 
-const val PRIVACY_POLICY_URL = "https://robertlangat.github.io/GridaveliWordSearch/privacy-policy.html"
+const val PRIVACY_POLICY_URL = "https://github.com/robertlangat/GridaveliWordSearch/blob/main/PRIVACY.md"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
