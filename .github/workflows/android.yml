@@ -5,6 +5,9 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -42,3 +45,17 @@ jobs:
           path: |
             core/build/reports/tests/
             app/build/reports/
+
+      # Publishes the APK as a direct download (handy for installing on a phone):
+      # https://github.com/<owner>/<repo>/releases/download/debug-latest/Gridaveli-WordSearch-debug.apk
+      - name: Publish debug APK to the "debug-latest" release
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk Gridaveli-WordSearch-debug.apk
+          gh release delete debug-latest --yes --cleanup-tag || true
+          gh release create debug-latest Gridaveli-WordSearch-debug.apk \
+            --prerelease --target "$GITHUB_SHA" \
+            --title "Latest debug build (${GITHUB_SHA::7})" \
+            --notes "Debug test build from commit $GITHUB_SHA. Play Games is not configured, so it runs offline only. Requires Android 7.0+."
