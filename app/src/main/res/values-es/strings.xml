@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="privacy_policy">Política de privacidad</string>
     <string name="watch_ad_for_hint">Ver un anuncio para obtener una pista</string>
     <string name="hint_reward_earned">+1 pista. ¡Gracias por verlo!</string>
     <string name="ad_not_ready">No hay ningún anuncio disponible ahora. Inténtalo más tarde.</string>

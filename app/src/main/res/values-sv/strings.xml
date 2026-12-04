@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="privacy_policy">Integritetspolicy</string>
     <string name="watch_ad_for_hint">Titta på en annons för en ledtråd</string>
     <string name="hint_reward_earned">+1 ledtråd. Tack för att du tittade!</string>
     <string name="ad_not_ready">Ingen annons finns tillgänglig just nu. Försök igen senare.</string>

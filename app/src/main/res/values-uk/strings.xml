@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="privacy_policy">Політика конфіденційності</string>
     <string name="watch_ad_for_hint">Переглянути рекламу й отримати підказку</string>
     <string name="hint_reward_earned">+1 підказка. Дякуємо за перегляд!</string>
     <string name="ad_not_ready">Зараз немає доступної реклами. Спробуйте пізніше.</string>

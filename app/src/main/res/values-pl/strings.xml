@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="privacy_policy">Polityka prywatności</string>
     <string name="watch_ad_for_hint">Obejrzyj reklamę, aby dostać podpowiedź</string>
     <string name="hint_reward_earned">+1 podpowiedź. Dziękujemy za obejrzenie!</string>
     <string name="ad_not_ready">Brak dostępnej reklamy. Spróbuj później.</string>

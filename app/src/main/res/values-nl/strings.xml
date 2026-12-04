@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="privacy_policy">Privacybeleid</string>
     <string name="watch_ad_for_hint">Bekijk een advertentie voor een hint</string>
     <string name="hint_reward_earned">+1 hint. Bedankt voor het kijken!</string>
     <string name="ad_not_ready">Er is nu geen advertentie beschikbaar. Probeer het later opnieuw.</string>

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="privacy_policy">Tietosuojakäytäntö</string>
     <string name="watch_ad_for_hint">Katso mainos ja saa vihje</string>
     <string name="hint_reward_earned">+1 vihje. Kiitos katsomisesta!</string>
     <string name="ad_not_ready">Mainosta ei ole nyt saatavilla. Yritä myöhemmin uudelleen.</string>

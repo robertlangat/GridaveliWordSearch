@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="privacy_policy">Política de privacidade</string>
     <string name="watch_ad_for_hint">Ver um anúncio para ganhar uma dica</string>
     <string name="hint_reward_earned">+1 dica. Obrigado por assistir!</string>
     <string name="ad_not_ready">Nenhum anúncio disponível agora. Tente mais tarde.</string>

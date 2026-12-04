@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="privacy_policy">Zásady ochrany soukromí</string>
     <string name="watch_ad_for_hint">Zhlédnout reklamu a získat nápovědu</string>
     <string name="hint_reward_earned">+1 nápověda. Díky za zhlédnutí!</string>
     <string name="ad_not_ready">Teď není k dispozici žádná reklama. Zkuste to později.</string>

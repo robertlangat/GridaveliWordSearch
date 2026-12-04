@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="privacy_policy">Datenschutzerklärung</string>
     <string name="watch_ad_for_hint">Werbung ansehen für einen Hinweis</string>
     <string name="hint_reward_earned">+1 Hinweis. Danke fürs Ansehen!</string>
     <string name="ad_not_ready">Gerade ist keine Werbung verfügbar. Versuche es später erneut.</string>

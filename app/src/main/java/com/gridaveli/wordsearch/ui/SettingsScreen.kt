@@ -40,6 +40,8 @@ import com.gridaveli.wordsearch.data.ThemeMode
 import com.gridaveli.wordsearch.ads.AdsManager
 import com.gridaveli.wordsearch.games.PlayGamesManager
 
+const val PRIVACY_POLICY_URL = "https://robertlangat.github.io/GridaveliWordSearch/privacy-policy.html"
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SettingsScreen(vm: GameViewModel, games: PlayGamesManager, ads: AdsManager, onBack: () -> Unit, onSignIn: () -> Unit) {
@@ -127,6 +129,15 @@ fun SettingsScreen(vm: GameViewModel, games: PlayGamesManager, ads: AdsManager, 
                     PlayGamesStatus(games, vm.profile.scorePending || vm.profile.pendingAchievements.isNotEmpty(), onSignIn)
                     games.lastError?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error) }
                 }
+            }
+            item {
+                HorizontalDivider(rowMod.padding(vertical = 8.dp))
+                OutlinedButton(
+                    onClick = {
+                        runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(PRIVACY_POLICY_URL))) }
+                    },
+                    modifier = rowMod.padding(horizontal = 16.dp),
+                ) { Text(stringResource(R.string.privacy_policy)) }
             }
             if (ads.privacyOptionsRequired) {
                 item {

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name" translatable="false">Gridaveli Word Search</string>
+    <string name="privacy_policy">Privacy policy</string>
     <string name="watch_ad_for_hint">Watch an ad for a hint</string>
     <string name="hint_reward_earned">+1 hint earned. Thanks for watching!</string>
     <string name="ad_not_ready">No ad is available right now. Try again later.</string>
