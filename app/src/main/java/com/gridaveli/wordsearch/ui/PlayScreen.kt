@@ -83,6 +83,8 @@ fun PlayScreen(vm: GameViewModel, onHome: () -> Unit, onSelectionStep: () -> Uni
     ) { pad ->
         BoxWithConstraints(Modifier.padding(pad).fillMaxSize().padding(horizontal = 12.dp, vertical = 8.dp)) {
             val wide = maxWidth > maxHeight * 1.05f
+            val sideWidth = min(340.dp, maxWidth * 0.4f)
+            val listMaxHeight = maxHeight * 0.32f
             val boardDesc = stringResource(R.string.board_description, p.size, p.size)
             val board = @Composable { m: Modifier ->
                 WordBoard(
@@ -98,7 +100,7 @@ fun PlayScreen(vm: GameViewModel, onHome: () -> Unit, onSelectionStep: () -> Uni
             if (wide) {
                 Row(Modifier.fillMaxSize(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     board(Modifier.weight(1f).fillMaxHeight())
-                    Column(Modifier.width(min(340.dp, maxWidth * 0.4f)).fillMaxHeight()) {
+                    Column(Modifier.width(sideWidth).fillMaxHeight()) {
                         ProgressHeader(vm, game)
                         Spacer(Modifier.size(8.dp))
                         WordList(game, Modifier.fillMaxWidth().weight(1f).verticalScroll(rememberScrollState()))
@@ -112,7 +114,7 @@ fun PlayScreen(vm: GameViewModel, onHome: () -> Unit, onSelectionStep: () -> Uni
                     Spacer(Modifier.size(8.dp))
                     WordList(
                         game,
-                        Modifier.fillMaxWidth().heightIn(max = maxHeight * 0.32f).verticalScroll(rememberScrollState()),
+                        Modifier.fillMaxWidth().heightIn(max = listMaxHeight).verticalScroll(rememberScrollState()),
                     )
                 }
             }
