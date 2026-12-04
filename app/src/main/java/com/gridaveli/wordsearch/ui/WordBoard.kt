@@ -262,7 +262,7 @@ fun WordBoard(
                 val center = Offset(viewW / 2f, viewH / 2f)
                 ZoomButton("−") { zoomBy(1f / 1.4f, center) }
                 ZoomButton("+") { zoomBy(1.4f, center) }
-                ZoomButton("⤢") { scale = 1f; offsetX = Float.NaN; offsetY = Float.NaN }
+                ZoomButton("1×") { scale = 1f; offsetX = Float.NaN; offsetY = Float.NaN }
             }
         }
     }

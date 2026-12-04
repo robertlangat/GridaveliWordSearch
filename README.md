@@ -67,7 +67,7 @@ artifact.
 
 **Selection.** Drag one finger in a straight line. The drag snaps to the nearest of
 the 8 directions, and you can start from either end of a word. Pinch with two
-fingers to zoom and pan. The + / − / ⤢ buttons appear on 9 × 9 and larger grids,
+fingers to zoom and pan. The − / + / 1× buttons appear on 9 × 9 and larger grids,
 and on any grid whose cells would be under 34 dp.
 
 **Generator guarantees.** These are checked by `PuzzleValidator` before a puzzle is
